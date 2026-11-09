@@ -12,23 +12,22 @@ Simple, yet more advanced replacement for the original [VRCWorldSettings](https:
 
 ### Dependencies - `1`
 
-* [VUdon Editors](https://github.com/Varneon/VUdon-Editors)
+* [VUdon Editors](https://github.com/Varneon/VUdon-Editors) *(Makes the prefab inspector more user-friendly)*
 
-### Import with [VRChat Creator Companion](https://vcc.docs.vrchat.com/)
+### A) Import with [VRChat Creator Companion](https://vcc.docs.vrchat.com/vpm/)
+* https://vpm.varneon.com/ *(Dependencies will be included in the repository lists)*
 
-> Coming Soon™
-
-### Import from [Unitypackage](https://docs.unity3d.com/2022.3/Documentation/Manual/AssetPackagesImport.html)
-
-1. Download latest `com.varneon.vudon.simple-player-settings.unitypackage` from [here](https://github.com/Varneon/VUdon-SimplePlayerSettings/releases/latest)
-2. Import the downloaded .unitypackage into your Unity project
+### B) Import from [Unitypackage](https://docs.unity3d.com/2022.3/Documentation/Manual/AssetPackagesImport.html)
+1. Download and import [dependencies](https://github.com/Varneon/VUdon-SimplePlayerSettings/README.md#dependencies---1) from the respective repositories with their specified installation instructions
+2. Download latest `com.varneon.vudon.simple-player-settings.unitypackage` from [here](https://github.com/Varneon/VUdon-SimplePlayerSettings/releases/latest)
+3. Import the downloaded .unitypackage into your Unity project
 
 <div align="center">
 
 ## Developed by Varneon with :hearts:
 
-[![Twitter Follow](https://img.shields.io/static/v1?style=for-the-badge&label=@Varneon&message=7.7K&color=1b9df0&logo=twitter)](https://twitter.com/Varneon)
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCKTxeXy7gyaxr-YA9qGWOYg?color=%23FF0000&label=Varneon&logo=YouTube&style=for-the-badge)](https://www.youtube.com/Varneon)
+[![Twitter Follow](https://img.shields.io/static/v1?style=for-the-badge&label=@Varneon&message=8.4K&color=1b9df0&logo=x)](https://x.com/Varneon)
+[![YouTube Channel Subscribers](https://img.shields.io/static/v1?style=for-the-badge&label=@Varneon&message=1.4K&color=%23FF0000&logo=YouTube)](https://www.youtube.com/Varneon)
 [![GitHub followers](https://img.shields.io/github/followers/Varneon?color=%23303030&label=Varneon&logo=GitHub&style=for-the-badge)](https://github.com/Varneon)
 
 </div>
