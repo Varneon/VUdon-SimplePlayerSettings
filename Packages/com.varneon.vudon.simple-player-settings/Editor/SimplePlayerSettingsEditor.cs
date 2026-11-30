@@ -39,9 +39,9 @@ namespace Varneon.VUdon.SimplePlayerSettings.Editor
         {
             base.OnEnable();
 
-            vrcWorldSettingsBehaviours = FindObjectsOfType<UdonBehaviour>().Where(u => IsUdonBehaviourVRCWorldSettings(u)).ToArray();
+            vrcWorldSettingsBehaviours = FindObjectsByType<UdonBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None).Where(u => IsUdonBehaviourVRCWorldSettings(u)).ToArray();
 
-            avatarScalingSettingsBehaviours = FindObjectsOfType<UdonBehaviour>().Where(u => IsUdonBehaviourAvatarScalingSettings(u)).ToArray();
+            avatarScalingSettingsBehaviours = FindObjectsByType<UdonBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None).Where(u => IsUdonBehaviourAvatarScalingSettings(u)).ToArray();
 
             hasVRCWorldSettingsBehaviours = vrcWorldSettingsBehaviours.Length > 0;
 
